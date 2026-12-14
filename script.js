@@ -1,7 +1,13 @@
 const translations = {
   en: {
-    langLabel: 'Language:',
+    pageTitle: 'Daniel Vasconcelos — Curriculum Vitae',
+    pageDescription: 'Curriculum Vitae of Daniel Vasconcelos — Business & Functional Analyst, Agile & Scrum, Computer Engineering.',
+    controlsLabel: 'Language and actions',
+    toolsLabel: 'Project tools and technologies',
+    langLabel: 'Language',
     printBtn: 'Print / PDF',
+    avatarAlt: 'Portrait of Daniel Vasconcelos',
+    heroEyebrow: 'Curriculum Vitae',
     subtitle: 'Business & Functional Analysis · Agile & Scrum · Computer Engineering',
     secProfile: 'Profile',
     profileText:
@@ -30,21 +36,37 @@ const translations = {
       'Implemented core features on a prototype focused on sustainability and carbon-footprint: frontend components with React and backend REST APIs with Node.js, integrated with SQL for data storage.',
     exp2TechExp:
       'Back-end focused in Java and Python, with practical SQL experience and server-side development; technical reporting in LaTeX; HTML/JavaScript; debugging and collaborative Git workflows.',
-    secEducation: 'Education History',
+    secEducation: 'Education',
     edu1Title: 'Post-Graduation in Agile & Project Management',
     edu1Date: 'Sept 2026 – March 2027',
     edu2Title: 'Degree in Computer Engineering',
     edu2Date: 'Sept 2022 – Jan 2026',
     secCerts: 'Courses & Certifications',
+    cert1Title: 'Professional Scrum Master I (PSM I)',
     cert1Date: 'Dec 2026',
+    cert2Title: 'Microsoft Power BI Desktop for Business Intelligence',
     cert2Date: 'May 2026 – June 2026',
     cert3Title: 'Leadership & People Management Course',
     cert3Date: 'Sept 2025 – Nov 2025',
-    secSkills: 'Skills'
+    secSkills: 'Skills',
+    skill1: 'SQL & Data Analysis',
+    skill2: 'Power BI',
+    skill3: 'Agile / Scrum Frameworks',
+    skill4: 'Requirements Gathering',
+    skill5: 'System & Process Analysis',
+    skill6: 'UML Modeling (Use Cases)',
+    skill7: 'User Acceptance Testing (UAT)',
+    skill8: 'Java & Python'
   },
   pt: {
-    langLabel: 'Idioma:',
+    pageTitle: 'Daniel Vasconcelos — Curriculum Vitae',
+    pageDescription: 'Curriculum Vitae de Daniel Vasconcelos — Análise Funcional e de Negócio, Agile & Scrum e Engenharia Informática.',
+    controlsLabel: 'Idioma e ações',
+    toolsLabel: 'Ferramentas e tecnologias do projeto',
+    langLabel: 'Idioma',
     printBtn: 'Imprimir / PDF',
+    avatarAlt: 'Fotografia de Daniel Vasconcelos',
+    heroEyebrow: 'Curriculum Vitae',
     subtitle: 'Análise Funcional & de Negócio · Agile & Scrum · Engenharia Informática',
     secProfile: 'Perfil',
     profileText:
@@ -79,46 +101,114 @@ const translations = {
     edu2Title: 'Licenciatura em Engenharia Informática',
     edu2Date: 'Set 2022 – Jan 2026',
     secCerts: 'Cursos e Certificações',
+    cert1Title: 'Professional Scrum Master I (PSM I)',
     cert1Date: 'Dez 2026',
+    cert2Title: 'Microsoft Power BI Desktop para Business Intelligence',
     cert2Date: 'Maio 2026 – Junho 2026',
     cert3Title: 'Curso de Liderança e Gestão de Pessoas',
     cert3Date: 'Setembro 2025 – Novembro 2025',
-    secSkills: 'Competências'
+    secSkills: 'Competências',
+    skill1: 'SQL e Análise de Dados',
+    skill2: 'Power BI',
+    skill3: 'Frameworks Agile / Scrum',
+    skill4: 'Levantamento de Requisitos',
+    skill5: 'Análise de Sistemas e Processos',
+    skill6: 'Modelação UML (Casos de Uso)',
+    skill7: 'Testes de Aceitação pelo Utilizador (UAT)',
+    skill8: 'Java e Python'
   }
 };
 
-function setLanguage(lang) {
-  const dict = translations[lang] || translations.en;
-  document.documentElement.lang = lang;
+function isSupportedLanguage(lang) {
+  return Object.prototype.hasOwnProperty.call(translations, lang);
+}
 
-  document.querySelectorAll('[data-i18n]').forEach((el) => {
-    const key = el.getAttribute('data-i18n');
-    if (dict[key]) {
-      el.textContent = dict[key];
+function getSavedLanguage() {
+  try {
+    const savedLanguage = window.localStorage.getItem('cv_lang');
+    return isSupportedLanguage(savedLanguage) ? savedLanguage : 'en';
+  } catch {
+    return 'en';
+  }
+}
+
+function setLanguage(lang) {
+  const selectedLanguage = isSupportedLanguage(lang) ? lang : 'en';
+  const dictionary = translations[selectedLanguage];
+  document.documentElement.lang = selectedLanguage;
+
+  document.querySelectorAll('[data-i18n]').forEach((element) => {
+    const key = element.getAttribute('data-i18n');
+    if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+      element.textContent = dictionary[key];
     }
   });
 
-  document.querySelectorAll('.lang-btn').forEach((btn) => {
-    const isActive = btn.getAttribute('data-lang') === lang;
-    btn.classList.toggle('active', isActive);
-    btn.setAttribute('aria-pressed', String(isActive));
+  document.querySelectorAll('[data-i18n-aria-label]').forEach((element) => {
+    const key = element.getAttribute('data-i18n-aria-label');
+    if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+      element.setAttribute('aria-label', dictionary[key]);
+    }
   });
 
-  localStorage.setItem('cv_lang', lang);
+  document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+    const key = element.getAttribute('data-i18n-alt');
+    if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+      element.setAttribute('alt', dictionary[key]);
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-content]').forEach((element) => {
+    const key = element.getAttribute('data-i18n-content');
+    if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+      element.setAttribute('content', dictionary[key]);
+    }
+  });
+
+  document.querySelectorAll('.lang-btn').forEach((button) => {
+    const isActive = button.getAttribute('data-lang') === selectedLanguage;
+    button.classList.toggle('active', isActive);
+    button.setAttribute('aria-pressed', String(isActive));
+  });
+
+  try {
+    window.localStorage.setItem('cv_lang', selectedLanguage);
+  } catch {
+    // Language switching still works when browser storage is unavailable.
+  }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  const savedLang = localStorage.getItem('cv_lang') || 'en';
-  setLanguage(savedLang);
-
-  document.querySelectorAll('.lang-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      setLanguage(btn.getAttribute('data-lang'));
+function initializeResume() {
+  document.querySelectorAll('.lang-btn').forEach((button) => {
+    button.addEventListener('click', () => {
+      setLanguage(button.getAttribute('data-lang'));
     });
   });
 
-  const printBtn = document.getElementById('print-btn');
-  if (printBtn) {
-    printBtn.addEventListener('click', () => window.print());
+  const printButton = document.getElementById('print-btn');
+  if (printButton) {
+    printButton.addEventListener('click', () => window.print());
   }
-});
+
+  const avatar = document.querySelector('.avatar');
+  const avatarFallback = document.getElementById('avatar-fallback');
+  if (avatar && avatarFallback) {
+    const showAvatarFallback = () => {
+      avatar.style.display = 'none';
+      avatarFallback.classList.add('is-visible');
+    };
+
+    avatar.addEventListener('error', showAvatarFallback);
+    if (avatar.complete && avatar.naturalWidth === 0) {
+      showAvatarFallback();
+    }
+  }
+
+  setLanguage(getSavedLanguage());
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initializeResume, { once: true });
+} else {
+  initializeResume();
+}
