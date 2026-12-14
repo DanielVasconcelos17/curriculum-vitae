@@ -39,7 +39,7 @@ const translations = {
     cert1Date: 'Dec 2026',
     cert2Date: 'May 2026 – June 2026',
     cert3Title: 'Leadership & People Management Course',
-    cert3Date: 'May 2026 – June 2026',
+    cert3Date: 'Sept 2025 – Nov 2025',
     secSkills: 'Skills'
   },
   pt: {
@@ -82,7 +82,7 @@ const translations = {
     cert1Date: 'Dez 2026',
     cert2Date: 'Maio 2026 – Junho 2026',
     cert3Title: 'Curso de Liderança e Gestão de Pessoas',
-    cert3Date: 'Maio 2026 – Junho 2026',
+    cert3Date: 'Setembro 2025 – Novembro 2025',
     secSkills: 'Competências'
   }
 };
