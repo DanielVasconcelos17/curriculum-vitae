@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=6" />
 </head>
 <body>
   <header class="hero">
@@ -62,6 +62,12 @@
               </svg>
               <span>+351 936 668 795</span>
             </a>
+            <a class="contact-item github-item" href="https://github.com/DanielVasconcelos17" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)" data-i18n-aria-label="githubLabel">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.77 2.24 3.42 1.59.1-.73.39-1.23.7-1.51-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.99 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.32-2.64 5.27-5.15 5.55.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z" />
+              </svg>
+              <span>github.com/DanielVasconcelos17</span>
+            </a>
           </div>
         </div>
       </div>
@@ -69,22 +75,84 @@
   </header>
 
   <main class="resume-content" id="main-content">
-    <section class="section-card profile-card" aria-labelledby="profile-title">
+    <section class="section-card profile-card" aria-labelledby="about-title">
       <div class="section-heading">
         <span class="section-kicker">01</span>
-        <h2 class="section-title" id="profile-title" data-i18n="secProfile">Profile</h2>
+        <h2 class="section-title" id="about-title" data-i18n="secAbout">About me</h2>
       </div>
       <p class="profile-text" data-i18n="profileText">
-        Computer Engineering graduate from NOVA FCT and Agile &amp; Project Management post-graduate student focused on Business/Functional Analysis and Scrum delivery. Experienced in translating user and business needs into technical specs, UML modeling, and SQL/Power BI analysis, bridging stakeholders and engineering teams.
+        Recent Computer Engineering graduate from NOVA FCT, currently pursuing a post-graduate qualification in Agile &amp; Project Management. Interested in Business/Functional Analysis and Scrum delivery, with experience translating user and business needs into technical specs, UML modeling, and SQL/Power BI analysis, bridging stakeholders and engineering teams.
       </p>
     </section>
 
-    <section class="section-card experience-card" aria-labelledby="experience-title">
+    <section class="section-card education-card" aria-labelledby="education-title">
       <div class="section-heading">
         <span class="section-kicker">02</span>
-        <h2 class="section-title" id="experience-title" data-i18n="secExperience">Relevant Experience</h2>
+        <h2 class="section-title" id="education-title" data-i18n="secEducation">Education</h2>
       </div>
+      <div class="education-list">
+        <article class="education-entry">
+          <div class="education-main">
+            <h3 class="entry-title" data-i18n="edu1Title">Post-Graduation in Agile &amp; Project Management</h3>
+            <p class="entry-org">NOVA School of Science and Technology</p>
+            <span class="entry-date" data-i18n="edu1Date">Sept 2026 – March 2027</span>
+          </div>
+          <span class="education-note" data-i18n="edu1Status">In progress · final average pending</span>
+        </article>
+        <article class="education-entry">
+          <div class="education-main">
+            <h3 class="entry-title" data-i18n="edu2Title">Degree in Computer Science</h3>
+            <p class="entry-org">NOVA School of Science and Technology</p>
+            <span class="entry-date" data-i18n="edu2Date">Sept 2022 – Jan 2026</span>
+          </div>
+          <span class="grade-badge"><span data-i18n="averageLabel">Average</span><strong data-i18n="average14">14</strong></span>
+        </article>
+        <article class="education-entry">
+          <div class="education-main">
+            <h3 class="entry-title" data-i18n="edu3Title">Secondary Education</h3>
+            <p class="entry-org">Escola Secundária Romeu Correia</p>
+            <span class="entry-date" data-i18n="edu3Date">2019 – 2022</span>
+          </div>
+          <span class="grade-badge"><span data-i18n="averageLabel">Average</span><strong data-i18n="average17">17.1</strong></span>
+        </article>
+      </div>
+    </section>
 
+    <section class="section-card certifications-card" aria-labelledby="certifications-title">
+      <div class="section-heading">
+        <span class="section-kicker">03</span>
+        <h2 class="section-title" id="certifications-title" data-i18n="secCerts">Courses &amp; Certifications</h2>
+      </div>
+      <div class="certification-grid">
+        <article class="entry compact">
+          <div class="entry-heading">
+            <h3 class="entry-title" data-i18n="cert1Title">Professional Scrum Master I (PSM I)</h3>
+            <p class="entry-org">Scrum Organization — scrum.org</p>
+            <span class="entry-date" data-i18n="cert1Date">Dec 2026</span>
+          </div>
+        </article>
+        <article class="entry compact">
+          <div class="entry-heading">
+            <h3 class="entry-title" data-i18n="cert2Title">Microsoft Power BI Desktop for Business Intelligence</h3>
+            <p class="entry-org">Maven Analytics — udemy.com</p>
+            <span class="entry-date" data-i18n="cert2Date">May 2026 – June 2026</span>
+          </div>
+        </article>
+        <article class="entry compact">
+          <div class="entry-heading">
+            <h3 class="entry-title" data-i18n="cert3Title">Leadership &amp; People Management Course</h3>
+            <p class="entry-org">Instituto CRIAP — institutocriap.com</p>
+            <span class="entry-date" data-i18n="cert3Date">Sept 2025 – Nov 2025</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-card experience-card" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <span class="section-kicker">04</span>
+        <h2 class="section-title" id="projects-title" data-i18n="secProjects">Academic Projects</h2>
+      </div>
       <div class="experience-list">
         <article class="entry">
           <div class="entry-header">
@@ -147,89 +215,80 @@
     </section>
 
     <div class="details-grid">
-      <section class="section-card" aria-labelledby="education-title">
+      <section class="section-card skills-card" aria-labelledby="skills-title">
         <div class="section-heading">
-          <span class="section-kicker">03</span>
-          <h2 class="section-title" id="education-title" data-i18n="secEducation">Education</h2>
+          <span class="section-kicker">05</span>
+          <h2 class="section-title" id="skills-title" data-i18n="secSkills">Skills</h2>
         </div>
-        <article class="entry compact">
-          <div class="entry-header">
-            <div class="entry-heading">
-              <h3 class="entry-title" data-i18n="edu1Title">Post-Graduation in Agile &amp; Project Management</h3>
-              <p class="entry-org">NOVA School of Science and Technology</p>
-            </div>
-            <span class="entry-date" data-i18n="edu1Date">Sept 2026 – March 2027</span>
-          </div>
-        </article>
-        <article class="entry compact">
-          <div class="entry-header">
-            <div class="entry-heading">
-              <h3 class="entry-title" data-i18n="edu2Title">Degree in Computer Engineering</h3>
-              <p class="entry-org">NOVA School of Science and Technology</p>
-            </div>
-            <span class="entry-date" data-i18n="edu2Date">Sept 2022 – Jan 2026</span>
-          </div>
-        </article>
+        <div class="tags skills-grid">
+          <span class="tag tag-primary" data-i18n="skill1">SQL &amp; Data Analysis</span>
+          <span class="tag tag-primary" data-i18n="skill2">Power BI</span>
+          <span class="tag tag-primary" data-i18n="skill3">Agile / Scrum Frameworks</span>
+          <span class="tag tag-primary" data-i18n="skill4">Requirements Gathering</span>
+          <span class="tag tag-primary" data-i18n="skill5">System &amp; Process Analysis</span>
+          <span class="tag tag-primary" data-i18n="skill6">UML Modeling (Use Cases)</span>
+          <span class="tag tag-primary" data-i18n="skill7">User Acceptance Testing (UAT)</span>
+          <span class="tag tag-primary" data-i18n="skill8">Java &amp; Python</span>
+        </div>
       </section>
 
-      <section class="section-card" aria-labelledby="certifications-title">
+      <section class="section-card languages-card" aria-labelledby="languages-title">
         <div class="section-heading">
-          <span class="section-kicker">04</span>
-          <h2 class="section-title" id="certifications-title" data-i18n="secCerts">Courses &amp; Certifications</h2>
+          <span class="section-kicker">06</span>
+          <h2 class="section-title" id="languages-title" data-i18n="secLanguages">Languages</h2>
         </div>
-        <article class="entry compact">
-          <div class="entry-header">
-            <div class="entry-heading">
-              <h3 class="entry-title" data-i18n="cert1Title">Professional Scrum Master I (PSM I)</h3>
-              <p class="entry-org">Scrum Organization — scrum.org</p>
-            </div>
-            <span class="entry-date" data-i18n="cert1Date">Dec 2026</span>
-          </div>
-        </article>
-        <article class="entry compact">
-          <div class="entry-header">
-            <div class="entry-heading">
-              <h3 class="entry-title" data-i18n="cert2Title">Microsoft Power BI Desktop for Business Intelligence</h3>
-              <p class="entry-org">Maven Analytics — udemy.com</p>
-            </div>
-            <span class="entry-date" data-i18n="cert2Date">May 2026 – June 2026</span>
-          </div>
-        </article>
-        <article class="entry compact">
-          <div class="entry-header">
-            <div class="entry-heading">
-              <h3 class="entry-title" data-i18n="cert3Title">Leadership &amp; People Management Course</h3>
-              <p class="entry-org">Instituto CRIAP — institutocriap.com</p>
-            </div>
-            <span class="entry-date" data-i18n="cert3Date">Sept 2025 – Nov 2025</span>
-          </div>
-        </article>
+        <div class="language-grid">
+          <article class="language-item">
+            <h3 class="language-name" data-i18n="languagePortuguese">Portuguese</h3>
+            <p class="language-level" data-i18n="portugueseLevel">Native</p>
+          </article>
+          <article class="language-item">
+            <h3 class="language-name" data-i18n="languageEnglish">English</h3>
+            <p class="language-level" data-i18n="englishLevel">Conversational</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-card soft-skills-card" aria-labelledby="soft-skills-title">
+        <div class="section-heading">
+          <span class="section-kicker">07</span>
+          <h2 class="section-title" id="soft-skills-title" data-i18n="secSoftSkills">Soft Skills</h2>
+        </div>
+        <div class="tags soft-skills-grid">
+          <span class="tag" data-i18n="softSkill1">Adaptability</span>
+          <span class="tag" data-i18n="softSkill2">Empathy</span>
+          <span class="tag" data-i18n="softSkill3">Time Management</span>
+          <span class="tag" data-i18n="softSkill4">Leadership</span>
+          <span class="tag" data-i18n="softSkill5">Organization</span>
+          <span class="tag" data-i18n="softSkill6">Proactivity</span>
+          <span class="tag" data-i18n="softSkill7">Problem Solving</span>
+          <span class="tag" data-i18n="softSkill8">Teamwork</span>
+          <span class="tag" data-i18n="softSkill9">Resilience</span>
+        </div>
+      </section>
+
+      <section class="section-card interests-card" aria-labelledby="interests-title">
+        <div class="section-heading">
+          <span class="section-kicker">08</span>
+          <h2 class="section-title" id="interests-title" data-i18n="secInterests">Interests</h2>
+        </div>
+        <div class="tags interests-grid">
+          <span class="tag" data-i18n="interest1">Artificial Intelligence</span>
+          <span class="tag" data-i18n="interest2">Films and Series</span>
+          <span class="tag" data-i18n="interest3">Football</span>
+          <span class="tag" data-i18n="interest4">Music</span>
+          <span class="tag" data-i18n="interest5">Sports and Padel</span>
+          <span class="tag" data-i18n="interest6">Traveling and experiencing new cultures</span>
+          <span class="tag" data-i18n="interest7">Go out with friends</span>
+        </div>
       </section>
     </div>
-
-    <section class="section-card skills-card" aria-labelledby="skills-title">
-      <div class="section-heading">
-        <span class="section-kicker">05</span>
-        <h2 class="section-title" id="skills-title" data-i18n="secSkills">Skills</h2>
-      </div>
-      <div class="tags skills-grid">
-        <span class="tag tag-primary" data-i18n="skill1">SQL &amp; Data Analysis</span>
-        <span class="tag tag-primary" data-i18n="skill2">Power BI</span>
-        <span class="tag tag-primary" data-i18n="skill3">Agile / Scrum Frameworks</span>
-        <span class="tag tag-primary" data-i18n="skill4">Requirements Gathering</span>
-        <span class="tag tag-primary" data-i18n="skill5">System &amp; Process Analysis</span>
-        <span class="tag tag-primary" data-i18n="skill6">UML Modeling (Use Cases)</span>
-        <span class="tag tag-primary" data-i18n="skill7">User Acceptance Testing (UAT)</span>
-        <span class="tag tag-primary" data-i18n="skill8">Java &amp; Python</span>
-        <span class="tag tag-primary" data-i18n="skill9">AI</span>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
     <p>2026 · Daniel Vasconcelos</p>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

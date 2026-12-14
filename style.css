@@ -265,6 +265,15 @@ a.contact-item:hover {
   color: #c4d7c8;
 }
 
+.github-item svg {
+  fill: currentColor;
+  stroke: none;
+}
+
+.github-item span {
+  overflow-wrap: anywhere;
+}
+
 .resume-content {
   display: flex;
   width: min(1040px, calc(100% - 40px));
@@ -460,24 +469,96 @@ a.contact-item:hover {
   gap: 18px;
 }
 
+.education-list {
+  display: grid;
+}
+
+.education-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.education-entry:first-child {
+  padding-top: 0;
+}
+
+.education-entry:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.education-main {
+  display: grid;
+  justify-items: start;
+  gap: 3px;
+  min-width: 0;
+}
+
+.education-main .entry-date {
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.grade-badge,
+.education-note {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 10px;
+  border: 1px solid rgba(129, 102, 25, 0.22);
+  border-radius: 6px;
+  background: #faf8f0;
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.grade-badge strong {
+  color: #604b10;
+  font-size: 0.87rem;
+  font-weight: 700;
+}
+
+.education-note {
+  border-color: #dce8de;
+  background: #f4f8f4;
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.certification-grid .entry.compact {
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 0 13px;
+  border-top: 0;
+  border-left: 2px solid #dce8de;
+}
+
+.certification-grid .entry-title {
+  font-size: 0.92rem;
+}
+
+.certification-grid .entry-date {
+  display: inline-block;
+  margin-top: 8px;
+  white-space: normal;
+}
+
 .entry.compact {
   margin: 0;
   padding: 0;
-}
-
-.entry.compact + .entry.compact {
-  margin-top: 17px;
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
-}
-
-.entry.compact .entry-header {
-  display: block;
-}
-
-.entry.compact .entry-date {
-  display: inline-block;
-  margin-top: 8px;
 }
 
 .skills-card .section-heading {
@@ -494,6 +575,48 @@ a.contact-item:hover {
   padding: 5px 12px;
   border-color: #d7e5d9;
   background: #f0f6f1;
+  font-size: 0.79rem;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.language-item {
+  padding: 12px 14px;
+  border-left: 3px solid var(--green-accent);
+  border-radius: 0 7px 7px 0;
+  background: #f4f8f4;
+}
+
+.language-name {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.language-level {
+  margin: 2px 0 0;
+  color: var(--text-muted);
+  font-size: 0.81rem;
+}
+
+.soft-skills-grid,
+.interests-grid {
+  gap: 8px;
+  margin-top: 0;
+}
+
+.soft-skills-grid .tag,
+.interests-grid .tag {
+  min-height: 30px;
+  padding: 4px 11px;
+  border-color: rgba(16, 75, 43, 0.13);
+  background: rgba(16, 75, 43, 0.045);
+  color: var(--text-muted);
   font-size: 0.79rem;
 }
 
@@ -671,6 +794,17 @@ a.contact-item:hover {
     grid-template-columns: 1fr;
     gap: 14px;
   }
+
+  .certification-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .education-entry {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -785,6 +919,11 @@ a.contact-item:hover {
     break-inside: auto;
   }
 
+  .experience-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
   .section-heading {
     gap: 3mm;
     margin-bottom: 3mm;
@@ -858,13 +997,49 @@ a.contact-item:hover {
     page-break-inside: avoid;
   }
 
-  .entry.compact + .entry.compact {
-    margin-top: 2.5mm;
-    padding-top: 2.5mm;
+  .education-entry {
+    gap: 2mm;
+    padding: 2.5mm 0;
+    break-inside: avoid;
   }
 
-  .entry.compact .entry-date {
-    margin-top: 1mm;
+  .grade-badge,
+  .education-note {
+    padding: 1mm 2mm;
+    font-size: 7pt;
+  }
+
+  .certification-grid {
+    gap: 3mm;
+  }
+
+  .certification-grid .entry.compact {
+    padding-left: 2.5mm;
+    break-inside: avoid;
+  }
+
+  .certification-grid .entry-title {
+    font-size: 8pt;
+  }
+
+  .language-grid {
+    gap: 2mm;
+  }
+
+  .language-item {
+    padding: 2mm 3mm;
+  }
+
+  .soft-skills-grid,
+  .interests-grid {
+    gap: 1mm;
+  }
+
+  .soft-skills-grid .tag,
+  .interests-grid .tag {
+    min-height: 0;
+    padding: 0.5mm 2mm;
+    font-size: 7pt;
   }
 
   .tag-primary {
