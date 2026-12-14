@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Vasconcelos — Curriculum Vitae</title>
+  <meta name="description" content="Curriculum Vitae of Daniel Vasconcelos — Business & Functional Analyst, Agile & Scrum, Computer Engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Top Bar: Language Switcher & Print -->
+    <nav class="top-bar no-print" aria-label="Language and actions">
+      <div class="lang-switch">
+        <span class="lang-label" data-i18n="langLabel">Language:</span>
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">🇬🇧 EN</button>
+        <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">🇵🇹 PT</button>
+      </div>
+      <button type="button" id="print-btn" class="print-btn" data-i18n="printBtn">Print / PDF</button>
+    </nav>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="avatar-wrapper">
+        <img
+          src="assets/profile.jpg"
+          alt="Daniel Vasconcelos"
+          class="avatar"
+          onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';"
+        />
+        <div id="avatar-fallback" class="avatar-fallback" aria-hidden="true">DV</div>
+      </div>
+
+      <div class="header-info">
+        <h1>Daniel Vasconcelos</h1>
+        <p class="subtitle" data-i18n="subtitle">
+          Business &amp; Functional Analysis · Agile &amp; Scrum · Computer Engineering
+        </p>
+        <p class="contact-line">
+          <span>Sobreda, Portugal</span>
+          <span class="sep">·</span>
+          <a href="mailto:danielvas1709@gmail.com">danielvas1709@gmail.com</a>
+          <span class="sep">·</span>
+          <a href="tel:+351936668795">+351 936 668 795</a>
+        </p>
+      </div>
+    </header>
+
+    <hr class="divider" />
+
+    <!-- Profile -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="secProfile">Profile</h2>
+      <p class="profile-text" data-i18n="profileText">
+        Computer Engineering graduate from NOVA FCT and Agile &amp; Project Management post-graduate student focused on Business/Functional Analysis and Scrum delivery. Experienced in translating user and business needs into technical specs, UML modeling, and SQL/Power BI analysis, bridging stakeholders and engineering teams.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Relevant Experience -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="secExperience">Relevant Experience</h2>
+
+      <!-- Item 1 -->
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3 class="entry-title" data-i18n="exp1Title">Software Engineering Project — Project "WorldEdit"</h3>
+            <p class="entry-org">FCT NOVA University Lisbon</p>
+          </div>
+          <span class="entry-date" data-i18n="exp1Date">Sept 2025 – Jan 2026</span>
+        </div>
+
+        <ul class="entry-list">
+          <li data-i18n="exp1B1">
+            Analyzed and mapped the architecture of an existing open-source system, identifying 15 structural patterns to facilitate functional enhancements.
+          </li>
+          <li data-i18n="exp1B2">
+            Supported Agile/Scrum execution for a 6-member team, actively maintaining project backlogs and tracking sprint progress through burndown charts.
+          </li>
+          <li data-i18n="exp1B3">
+            Authored UML documentation and evaluated system metrics to keep technical changes aligned with project requirements.
+          </li>
+        </ul>
+
+        <p class="entry-subtext">
+          <strong data-i18n="techExpLabel">Technical Expertise:</strong>
+          <span data-i18n="exp1TechExp">
+            Object-Oriented Programming and software design principles; Agile/Scrum methodologies; code analysis, design patterns, and refactoring; UML documentation, burndown charts, and unit testing.
+          </span>
+        </p>
+
+        <div class="tags">
+          <span class="tag">JUnit</span>
+          <span class="tag">StarUML</span>
+          <span class="tag">Metric Tree Plugin</span>
+          <span class="tag">IntelliJ IDEA</span>
+          <span class="tag">Agile / Scrum</span>
+          <span class="tag">UML</span>
+        </div>
+      </article>
+
+      <!-- Item 2 -->
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3 class="entry-title" data-i18n="exp2Title">Curricular Development Activity — Project Track</h3>
+            <p class="entry-org">FCT NOVA University Lisbon</p>
+          </div>
+          <span class="entry-date" data-i18n="exp2Date">Feb 2025 – Jul 2025</span>
+        </div>
+
+        <ul class="entry-list">
+          <li data-i18n="exp2B1">
+            Translated user feedback into actionable functional and technical specifications to align a sustainability and carbon-footprint prototype with end-user needs.
+          </li>
+          <li data-i18n="exp2B2">
+            Supported data modeling, system integration, and backend/full-stack feature delivery across React (frontend), Node.js (REST APIs), and SQL/Google Cloud Datastore.
+          </li>
+          <li data-i18n="exp2B3">
+            Collaborated in a multidisciplinary team on code quality reviews, debugging, technical documentation in LaTeX, and final demo deployment.
+          </li>
+          <li data-i18n="exp2B4">
+            Implemented core features on a prototype focused on sustainability and carbon-footprint: frontend components with React and backend REST APIs with Node.js, integrated with SQL for data storage.
+          </li>
+        </ul>
+
+        <p class="entry-subtext">
+          <strong data-i18n="techExpLabel">Technical Expertise:</strong>
+          <span data-i18n="exp2TechExp">
+            Back-end focused in Java and Python, with practical SQL experience and server-side development; technical reporting in LaTeX; HTML/JavaScript; debugging and collaborative Git workflows.
+          </span>
+        </p>
+
+        <div class="tags">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Google Cloud Datastore</span>
+          <span class="tag">Postman</span>
+          <span class="tag">Docker</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Miro</span>
+          <span class="tag">LaTeX</span>
+        </div>
+      </article>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Education History -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="secEducation">Education History</h2>
+
+      <article class="entry compact">
+        <div class="entry-header">
+          <div>
+            <h3 class="entry-title" data-i18n="edu1Title">Post-Graduation in Agile &amp; Project Management</h3>
+            <p class="entry-org">NOVA School of Science and Technology</p>
+          </div>
+          <span class="entry-date" data-i18n="edu1Date">Sept 2026 – March 2027</span>
+        </div>
+      </article>
+
+      <article class="entry compact">
+        <div class="entry-header">
+          <div>
+            <h3 class="entry-title" data-i18n="edu2Title">Degree in Computer Engineering</h3>
+            <p class="entry-org">NOVA School of Science and Technology</p>
+          </div>
+          <span class="entry-date" data-i18n="edu2Date">Sept 2022 – Jan 2026</span>
+        </div>
+      </article>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Courses & Certifications -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="secCerts">Courses &amp; Certifications</h2>
+
+      <article class="entry compact">
+        <div class="entry-header">
+          <div>
+            <h3 class="entry-title">Professional Scrum Master I (PSM I)</h3>
+            <p class="entry-org">Scrum Organization — scrum.org</p>
+          </div>
+          <span class="entry-date" data-i18n="cert1Date">Dec 2026</span>
+        </div>
+      </article>
+
+      <article class="entry compact">
+        <div class="entry-header">
+          <div>
+            <h3 class="entry-title">Microsoft Power BI Desktop for Business Intelligence</h3>
+            <p class="entry-org">Maven Analytics — udemy.com</p>
+          </div>
+          <span class="entry-date" data-i18n="cert2Date">May 2026 – June 2026</span>
+        </div>
+      </article>
+
+      <article class="entry compact">
+        <div class="entry-header">
+          <div>
+            <h3 class="entry-title" data-i18n="cert3Title">Leadership &amp; People Management Course</h3>
+            <p class="entry-org">Instituto CRIAP — institutocriap.com</p>
+          </div>
+          <span class="entry-date" data-i18n="cert3Date">May 2026 – June 2026</span>
+        </div>
+      </article>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Core Skills -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="secSkills">Skills</h2>
+      <div class="tags skills-grid">
+        <span class="tag tag-primary">SQL &amp; Data Analysis</span>
+        <span class="tag tag-primary">Power BI</span>
+        <span class="tag tag-primary">Agile / Scrum Frameworks</span>
+        <span class="tag tag-primary">Requirements Gathering</span>
+        <span class="tag tag-primary">System &amp; Process Analysis</span>
+        <span class="tag tag-primary">UML Modeling (Use Cases)</span>
+        <span class="tag tag-primary">User Acceptance Testing (UAT)</span>
+        <span class="tag tag-primary">Java &amp; Python</span>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>2026 · Daniel Vasconcelos</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
